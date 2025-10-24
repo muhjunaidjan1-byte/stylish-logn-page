@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us</title>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #0099ff, #0044cc);
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .contact-box {
+        background: #283593;
+        padding: 50px;
+        width: 400px;
+        border: 3px solid #00b0ff;
+        border-radius: 8px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        text-align: center;
+        color: white;
+    }
+
+    h1 {
+        margin-bottom: 10px;
+        font-size: 28px;
+        letter-spacing: 1px;
+    }
+
+    p {
+        font-size: 14px;
+        color: #cfd8dc;
+        margin-bottom: 30px;
+    }
+
+    input, textarea {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 20px;
+        background: transparent;
+        border: none;
+        border-bottom: 2px solid #00b0ff;
+        color: white;
+        font-size: 15px;
+        outline: none;
+    }
+
+    input::placeholder, textarea::placeholder {
+        color: #b0bec5;
+    }
+
+    textarea {
+        height: 80px;
+        resize: none;
+    }
+
+    button {
+        background: transparent;
+        border: 2px solid #00b0ff;
+        color: white;
+        padding: 10px 25px;
+        font-size: 14px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #00b0ff;
+    }
+</style>
+</head>
+<body>
+
+    <div class="contact-box">
+        <h1>CONTACT US</h1>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Mail" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit">SUBMIT →</button>
+        </form>
+    </div>
+
+</body>
+</html>
